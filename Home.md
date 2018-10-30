@@ -16,9 +16,9 @@ module load cmake/3.13.0
 ```
 Export environment variables specifying mpi compilers and parallel hdf library
 ```
-export FC=/opt/intel/impi/2019.0.117/intel64/bin/mpif90
-export CC=/opt/intel/impi/2019.0.117/intel64/bin/mpicc
-export HDF_ROOT=/install/dir/specified/above
+export FC=$MPI_ROOT/bin/mpif90
+export CC=$MPI_ROOT/bin/mpicc
+export HDF_ROOT=$HDF_DIR
 ```
 Now to configure with cmake and build/install with make
 ```
