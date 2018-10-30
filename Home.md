@@ -1,24 +1,5 @@
 Welcome to the openmc wiki!
 
-# Installing Parallel HDF5
-
-So far I am just going with the current version of Intel MPI (2019.###) already installed on the system, so I have just module loaded that
-```bash
-module load intel/2019
-```
-Next we need to download the hdf5 source so we can compile with mpi support
-```bash
-wget https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.10/hdf5-1.10.4/src/hdf5-1.10.4.tar.gz
-```
-Finally I followed the install instructions in the source code, `release_docs/INSTALL_parallel`
-```bash
-CC=/opt/intel/impi/2019.0.117/intel64/bin/mpicc ./configure --enable-parallel --enable-fortran --prefix=/path/to/install/dir
-make
-make check
-make install
-```
-Builds and install successfully :thumbsup: :thumbsup:. But fails a couple of the tests :thumbsdown:.
-
 # Install OpenMC
 
 Clone repository
@@ -29,7 +10,7 @@ git checkout master
 ```
 Make sure modules are loaded
 ```
-module load intel/2019
+module load openmpi/3.1.3
 module load cmake/3.##.##
 ```
 Export environment variables specifying mpi compilers and parallel hdf library
