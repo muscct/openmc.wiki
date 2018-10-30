@@ -18,7 +18,7 @@ Export environment variables specifying mpi compilers and parallel hdf library
 ```
 export FC=$MPI_ROOT/bin/mpif90
 export CC=$MPI_ROOT/bin/mpicc
-export HDF_ROOT=$HDF_DIR
+export HDF_ROOT=$HDF5_DIR
 ```
 Now to configure with cmake and build/install with make
 ```
