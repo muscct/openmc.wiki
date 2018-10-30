@@ -11,7 +11,8 @@ git checkout master
 Make sure modules are loaded
 ```
 module load openmpi/3.1.3
-module load cmake/3.##.##
+module load hdf5/1.10.4-openmpi
+module load cmake/3.13.0
 ```
 Export environment variables specifying mpi compilers and parallel hdf library
 ```
