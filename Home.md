@@ -31,9 +31,9 @@ make install
 Seems to work. There were some errors about the Python directories, but they haven't been installed yet.
 
 ## Testing OpenMC
-Download test data
+Download test data (make sure you are in the directory that contains the `openmc` repo.
 ```
-wget -O nndc_hdf5.tar.xz $(cat <openmc_root>/.travis.yml | grep anl.box | awk '{print $2}')
+wget -O nndc_hdf5.tar.xz $(cat openmc/.travis.yml | grep anl.box | awk '{print $2}')
 tar xJvf nndc_hdf5.tar.xz
 export OPENMC_CROSS_SECTIONS=$(pwd)/nndc_hdf5/cross_sections.xml
 
